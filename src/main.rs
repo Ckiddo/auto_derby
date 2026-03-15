@@ -1,6 +1,8 @@
 pub mod camera;
 pub mod egui_system;
 pub mod my_formatter;
+pub mod side_panel_content;
+pub mod top_panel_content;
 
 use crate::{
     camera::setup_cameras,
@@ -26,7 +28,6 @@ fn main() {
 }
 
 #[test]
-// #[show_image::main]
 fn test_capture_image() {
     // use show_image::{ImageInfo, ImageView};
     use crate::my_formatter::MyFormatter;
